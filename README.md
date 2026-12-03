@@ -1,6 +1,8 @@
 # funny_lidar_slam fitness_score
 
 
+At first, you need to publish the fitness_score as a ros2 topic
+
     ros2 topic list
 
 # Check fitness score is reasonable
